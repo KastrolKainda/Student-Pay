@@ -1,0 +1,144 @@
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* FORM CONTAINER */
+#ab {
+    width: 420px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* LOGO SECTION */
+.logo-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-section img {
+    width: 70px;
+    margin-bottom: 10px;
+    border-radius: 35px;
+}
+
+.logo-section h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* HEADER */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* LABELS */
+label {
+    font-size: 14px;
+}
+
+/* INPUT FIELDS */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* INPUT FOCUS */
+input:focus {
+    box-shadow: 0 0 6px #00c6ff;
+    transition: 0.3s;
+}
+
+/* PASSWORD CONTAINER */
+.password-container {
+    position: relative;
+}
+
+.password-container i {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 114, 255, 0.4);
+}
+
+/* FORGOT PASSWORD */
+p {
+    text-align: right;
+    margin-top: 15px;
+}
+
+#jk {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+#jk:hover {
+    color: #00c6ff;
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media(max-width: 500px) {
+    #ab {
+        width: 90%;
+        padding: 30px;
+    }
+}

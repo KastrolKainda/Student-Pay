@@ -1,0 +1,87 @@
+h1{
+    color: #fff;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+    /*button for the adding of the new employee & table head*/
+.all .btn-primary {
+    background-color: rgb(19, 101, 224);
+    margin-left: 360px;
+    border-radius: 10px;
+    padding: 10px;
+    text-decoration: none;
+    color: #fff;
+}
+.all .btn-primary:hover{
+    color: #fff;
+    background-color: greenyellow;
+}
+
+.table{
+    margin: auto;
+    margin-top: 30px;
+}
+
+thead{
+    background-color: #000;
+    color: #fff;
+    width: 250px;
+    height: 50px;
+    padding: 5px;
+}
+    /* table background*/
+tbody{
+    background-color: #0c2b5b;
+    color: #fff;
+    height: 300px;
+    padding: 25px;
+}
+td{
+    font-size: 40px bold;
+}
+
+
+    /* for the back button going back to the ADMIN HOME*/
+#bt .btn-primary{
+    background-color: rgb(19, 101, 224);
+    border-radius: 10px;
+    border: 2px #fff solid;
+    padding: 10px;
+    margin-left: 1260px;
+    margin-top: -60px;
+    height: 50px;
+    width: 132px;
+    text-decoration: none;
+    color: #fff;
+}
+    /* for hover*/
+#bt .btn-primary:hover{
+    background-color:#000;
+}
+
+body{
+    background: rgb(217, 65, 19);
+}
+
+    /* Delete and Edit Buttons only*/
+.text-light{
+    text-decoration: none;
+    font: 15px;
+    color: #fff;
+}
+
+    /* Add new and Previous*/
+.bt-bottom{
+    display: inline-block;
+    text-align: center;
+    padding-left: 700px;
+}
+
+.bt-bottom a{
+    text-decoration: none;
+    color: #fff;
+    height: 50px;
+    width: 200px; 
+}
